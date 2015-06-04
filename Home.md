@@ -13,7 +13,7 @@ The following is a list of web sites that describe actual file I/O bench marking
    7) http://www.fsl.cs.sunysb.edu/docs/fsbench/checklist.html
    8) http://filesystems.org/project-fsbench.html
 
-There are not accepted gold standards for file I/O at the time of writing (June/2015), that are available to the open source community.  In reading some of the above there are some studies that suggest the following be done to truly establish a benchmark:
+There are no accepted gold standards for file I/O at the time of writing (June/2015), that are available to the open source community.  In reading some of the above there are some studies that suggest the following be done to truly establish a benchmark:
 
                Establish timing accuracy (Verified timing to known standard)
                Establish known benchmark Standards:
